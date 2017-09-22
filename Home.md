@@ -15,9 +15,6 @@ number of classes that are useful for working with polarized light
 or the optics of thin films. The library is designed to enable
 expansion of new models.
 
-<h2>Current Version</h2>
-
-<p><a href="download.htm">Download version 7.00 (January 2015)</a><br>
 <a href="history.htm">See version history</a></p>
 
 <h2>Author</h2>
