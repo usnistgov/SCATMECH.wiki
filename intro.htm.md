@@ -1,20 +1,16 @@
-  <title>SCATMECH: Introduction</title>
+  <!---<title>SCATMECH: Introduction</title>--->
 
   <table width="98%" border="0" cellpadding="0" cellspacing="0"  align="center">
     <tr>
       <td>
         <p class="nav"><a href="index.htm">SCATMECH</a> &gt; Introduction</p>
-
         <h1>Introduction</h1>
-	<hr>
-
         <p>While carrying out research on optical
         scattering from surfaces, we have developed an extensive
         amount of software to evaluate different theoretical models
         for light scattering and other optical phenomena. To allow others to use the models
         without their own extensive software development, we are
         distributing the SCATMECH library.
-
         <p>The SCATMECH library consists of a set of C++ object
         classes that allow programmers to manipulate a number of complex optical quantities.
         It adds to standard C++ code data types
@@ -40,8 +36,6 @@
         two-dimensional gratings. All of these classes are designed to be
         expandable, so that we and others can add new models and
         functionality to the library.</p>
-
-
 	<p>Many of these models have parameters that are, in themselves,
 	models. For example, theories for scattering by surface
 	roughness require models to describe the surface
@@ -51,8 +45,6 @@
 	library that describe the distribution of surface slopes, the
 	power spectral density function, the volume scattering phase
 	function, one- or two-dimensional gratings, etc.</p>
-
-
         <p><a href="examples.htm">Examples</a> given in the
         documentation demonstrate how relatively few lines of code
         can be used to analyze some relatively complicated
@@ -69,7 +61,6 @@
         the class library can be used to calculate the reflectance of thin films. Finally, the <a href=
         "examples.htm#Example4">fourth example</a> is a program that
         calculates the Mie scattering by an isolated sphere.</p>
-
         <p>Implementing light scattering calculations in an
         object-oriented programming environment makes full use of
         that environment. By using class inheritance, for example,
@@ -88,7 +79,6 @@
         function of the incident and scattering directions, the abstract
 	class <a href="BRDF_Model.htm">BRDF_Model</a> was developed that
 	returns this information.</p>
-
         <p>This hypertext document, and those linked by it,
         constitutes the documentation for the SCATMECH library. A
         list of <a href="classes.htm">classes and functions</a> are
@@ -96,7 +86,6 @@
         those classes and external functions. Four <a href=
         "examples.htm">examples</a> are given of programs, which
         make use of different features of the library.</p>
-
         <p>This software was developed at the <a href=
         "http://www.nist.gov">National Institute of Standards and
         Technology</a> by employees of the Federal Government in
@@ -112,27 +101,9 @@
         provided that any derivative works bear some notice that
         they are derived from it, and any modified versions bear
         some notice that they have been modified.</p>
-
 	<p><a href="#top"><span class="totop">Return to top</span></a></p>
-
 <!-- START FOOTER -->
 <hr>
-<h2>For More Information</h2>
-
-<p>
-<a href="http://www.nist.gov/pml/div685/grp06/germer.cfm">SCATMECH Technical Information and Questions</a><br>
-<a href="http://www.nist.gov/pml/div685/index.cfm" target="_top">Sensor Science Division Home Page</a><br>
-<a href="mailto:fraser@nist.gov">Sensor Science Division Inquiries</a><br>
-<a href="mailto:thomas.germer@nist.gov">Website Comments</a>
-
-<p>
-Current SCATMECH version: <a href="./download.htm">7.00 (January 2015)</a><br>
-This page first online: Version 3.00 (December 2001) <br>
-This page last modified: Version 7.00 (January 2015) <br>
-
-<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
-<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
-
 </td>
 </tr>
 </table>
