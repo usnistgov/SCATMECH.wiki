@@ -1,14 +1,5 @@
-<html>
-<head>
-  <link rel="STYLESHEET" href="style.css" type="text/css">
-  <meta name="generator" content=
-  "HTML Tidy for Cygwin (vers 1st September 2004), see www.w3.org">
-
   <title>SCATMECH: Introduction</title>
-<script language="JavaScript" id="_fed_an_js_tag" src="/js/federated-analytics.all.min.js?agency=NIST&subagency=pml&pua=UA-37115410-46&yt=true"></script>
-</head>
 
-<body>
   <table width="98%" border="0" cellpadding="0" cellspacing="0"  align="center">
     <tr>
       <td>
@@ -145,6 +136,3 @@ This page last modified: Version 7.00 (January 2015) <br>
 </td>
 </tr>
 </table>
-
-</body>
-</html>
