@@ -1,1 +1,1 @@
-See <a href="https://thomas-germer.github.io/SCATMECH/">SCATMECH Website</a> for documentation.
+See <a href="https://pages.nist.gov/SCATMECH/">SCATMECH Website</a> for documentation.
